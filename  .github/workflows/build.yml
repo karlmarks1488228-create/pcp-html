@@ -17,7 +17,7 @@ jobs:
           yes | sdkmanager --licenses > /dev/null || true
           sdkmanager --install "platforms;android-34" "build-tools;34.0.0"
       - name: generate project
-        run: |
+        run
           mkdir -p app/src/main/java/pcp/workbench app/src/main/assets app/src/main/res/mipmap-xxxhdpi
           cat > settings.gradle <<'EOF'
           pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
